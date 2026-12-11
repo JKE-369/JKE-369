@@ -35,4 +35,4 @@ English (full professional) · German (A2–B1, working towards B2) · Malayalam
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/joel-kuriyen-elias/) · joelkuriyenelias007@gmail.com
+[LinkedIn](https://www.linkedin.com/in/joel-kuriyen-elias/) · eliasjoelkuriyen@gmail.com
